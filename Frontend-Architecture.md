@@ -15,12 +15,12 @@
 
 ```plaintext
 /app/admin/users/_components/
-├── UsersTable/                 # TanStack Table implementations
+├── user-table/                 # TanStack Table implementations
 │   ├── columns.tsx             # Column definitions
 │   ├── filters.tsx             # Filter components
 │   └── table.tsx               # Table implementation
-├── UserOperations/           # Action components
-├── UserDialogs/              # Modal components
+├── user-operations/           # Action components
+├── user-dialogs/              # Modal components
 └── forms/                    # Form components
 ```
 
@@ -28,7 +28,7 @@
 
 1. List Components
 
-1. DataTable with sortable columns
+1. data-table with sortable columns
 2. Pagination controls
 3. Bulk action handlers
 
