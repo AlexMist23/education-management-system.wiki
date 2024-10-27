@@ -1,8 +1,8 @@
 ## Phase 1: Foundation (Current)
 - [x] Project setup and documentation
 - [x] Basic architecture decisions
-- [ ] Database schema design
-- [ ] Authentication implementation
+- [x] Database schema design
+- [x] Authentication implementation
 
 ## Phase 2: Core Features
 - [ ] User management system
