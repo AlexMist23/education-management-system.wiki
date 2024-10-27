@@ -1,5 +1,3 @@
-# Project Timeline
-
 ## Phase 1: Foundation (Current)
 - [x] Project setup and documentation
 - [x] Basic architecture decisions
